@@ -1,6 +1,6 @@
 Welcome to Git!
 Git is a distributed verison control system.
-Git is free.
+Git is free software distributed under the GPL.
 
 This is another message.
 This is the change.
