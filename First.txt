@@ -4,3 +4,6 @@ Git is free software distributed under the GPL.
 
 This is another message.
 This is the change.
+
+In this part,we are going to settle 中文乱码 problem
+这是一句中文，我现在希望在提交时它不会变成乱码。
